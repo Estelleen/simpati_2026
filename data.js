@@ -1,0 +1,155 @@
+const panitiaData = [
+  {
+    nama: "Etsa Tharifa",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Sekretaris & Bendahara",
+    posisi: "Koordinator",
+  },
+  {
+    nama: "Angga Nugraha",
+    univ: "STT WASTUKANCANA",
+    divisi: "Sekretaris & Bendahara",
+    posisi: "Wakil Koordinator",
+  },
+  {
+    nama: "Fatma Salsabila",
+    univ: "-",
+    divisi: "Sekretaris & Bendahara",
+    posisi: "Volunteer",
+  },
+  {
+    nama: "Tahta Pramesti",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Acara",
+    posisi: "Koordinator",
+  },
+  {
+    nama: "Amelia Ismawanti",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Acara",
+    posisi: "Wakil Koordinator",
+  },
+  {
+    nama: "Syakhira Rizkyta Mutiara Barnas",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Acara",
+    posisi: "Staff",
+  },
+  {
+    nama: "Dela Puspita Sari",
+    univ: "Institut Pertanian Bogor",
+    divisi: "Acara",
+    posisi: "Staff",
+  },
+  {
+    nama: "Nadiya Salsabila",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Acara",
+    posisi: "Staff",
+  },
+  {
+    nama: "Shalvina Nurul Aridza Pratiwi",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Humas",
+    posisi: "Koordinator",
+  },
+  {
+    nama: "Gusti Putra Kusumah",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Humas",
+    posisi: "Wakil Koordinator",
+  },
+  {
+    nama: "Rina Dwi Agustin",
+    univ: "Politeknik Al Islam Bandung",
+    divisi: "Humas",
+    posisi: "Staff",
+  },
+  {
+    nama: "Rachel Regina Shalma",
+    univ: "Institut Seni Budaya Indonesia Bandung",
+    divisi: "PDD",
+    posisi: "Koordinator",
+  },
+  {
+    nama: "Nadhira Putri Dwichayani",
+    univ: "STT WASTUKANCANA",
+    divisi: "PDD",
+    posisi: "Wakil Koordinator",
+  },
+  {
+    nama: "Dyah Wahyu Tri Handayani",
+    univ: "POLITEKNIK ENJINERING INDORAMA",
+    divisi: "PDD",
+    posisi: "Staff",
+  },
+  {
+    nama: "Nabila Hardiningrum",
+    univ: "Poltekkes Kemenkes Bandung",
+    divisi: "PDD",
+    posisi: "Staff",
+  },
+  {
+    nama: "Eva Wulandari",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Konsumsi",
+    posisi: "Koordinator",
+  },
+  {
+    nama: "Nida Hanif Aulia",
+    univ: "STIKes Holistik Purwakarta",
+    divisi: "Konsumsi",
+    posisi: "Wakil Koordinator",
+  },
+  {
+    nama: "Nabila Putri Perwitasari",
+    univ: "Universitas Singaperbangsa Karawang",
+    divisi: "Konsumsi",
+    posisi: "Staff",
+  },
+  {
+    nama: "Andika Raditya Maulana",
+    univ: "UNISMU",
+    divisi: "Korlap",
+    posisi: "Koordinator",
+  },
+  {
+    nama: "Kayla Talitha Arifin",
+    univ: "Universitas Jenderal Soedirman",
+    divisi: "Korlap",
+    posisi: "Wakil Koordinator",
+  },
+  {
+    nama: "Rifaldi Permana",
+    univ: "Universitas Jenderal Achmad Yani",
+    divisi: "Korlap",
+    posisi: "Staff",
+  },
+  {
+    nama: "Ina Nuryani",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Korlap",
+    posisi: "Staff",
+  },
+  {
+    nama: "Aditya Irwansyah",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Logistik dan Dekorasi",
+    posisi: "Koordinator",
+  },
+  {
+    nama: "Rizqi Muhammad Habibi",
+    univ: "Universitas Pendidikan Indonesia",
+    divisi: "Logistik dan Dekorasi",
+    posisi: "Wakil Koordinator",
+  },
+  {
+    nama: "Astri Nur Ramadhani",
+    univ: "UNISMU",
+    divisi: "Logistik dan Dekorasi",
+    posisi: "Staff",
+  },
+];
+
+// Urutan posisi untuk sorting
+const urutanPosisi = ["Koordinator", "Wakil Koordinator", "Staff", "Volunteer"];

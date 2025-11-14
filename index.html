@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pengumuman Panitia SIMPATI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Indie+Flower&family=Pangolin&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav id="navbar">
+      <a href="#home" onclick="showPage('home')">🏠 Cek Nama</a>
+      <a onclick="showAllPanitia()">👥 Seluruh Kepanitiaan</a>
+    </nav>
+
+    <main>
+      <!-- Halaman Cek Nama -->
+      <section id="home" class="page active">
+        <div class="main">
+          <h1>Cek Divisi Kamu!</h1>
+          <p>Masukkan nama lengkap buat lihat divisi kamu ya.</p>
+          <form id="checkForm">
+            <input
+              type="text"
+              id="namaInput"
+              placeholder="Contoh: Etsa Tharifa"
+              required
+            />
+            <button type="submit">Cek Posisi</button>
+          </form>
+          <div id="errorMsg" class="error-message"></div>
+        </div>
+      </section>
+
+      <!-- Halaman Detail Divisi -->
+      <section id="detail" class="page">
+        <h1 id="welcomeMsg"></h1>
+        <div id="userInfo"></div>
+
+        <h2>Anggota Divisi <span id="divisiName"></span> Lainnya:</h2>
+        <div id="divisiList" class="card-container"></div>
+
+        <div class="button-group">
+          <button onclick="showPage('home')">Kembali ke Cek Nama</button>
+          <button onclick="showAllPanitia()">Lihat Seluruh Panitia</button>
+        </div>
+      </section>
+      <!-- Halaman Seluruh Kepanitiaan -->
+      <section id="all" class="page">
+        <h1>Daftar Seluruh Kepanitiaan</h1>
+        <div id="divisi-container" class="divisi-container"></div>
+
+        <!-- card join wa -->
+        <div class="wa-card-container">
+          <div
+            class="wa-card"
+            onclick="window.open('https://chat.whatsapp.com/EV5lpfJ9nXpJTcarJgjUuf?mode=wwt')"
+          >
+            <h3>Komunitas Whatsapp Panitia</h3>
+            <p>Klik untuk bergabung</p>
+          </div>
+        </div>
+
+        <div class="button-group" style="text-align: center">
+          <button onclick="showPage('home')">Kembali ke Cek Nama</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
